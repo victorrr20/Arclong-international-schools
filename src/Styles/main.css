@@ -1,0 +1,148 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+}
+
+.login-card {
+  background: var(--white-color);
+  padding: 30px 25px;
+  width: 350px;
+  border-radius: 6px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.logo-icon {
+  background: var(--orange-color);
+  color: var(--white-color);
+  padding: 8px;
+  border-radius: 50%;
+}
+
+.logo h2 {
+  color: var(--heading-color);
+}
+
+.form-group {
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  font-size: 14px;
+  margin-bottom: 5px;
+  display: block;
+}
+
+.input-box {
+  position: relative;
+}
+
+.input-box input {
+  width: 100%;
+  padding: 10px;
+  padding-right: 35px;
+  border: 1px solid var(--semi-white-color);
+  border-radius: 4px;
+}
+
+.input-box .icon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 14px;
+}
+
+.options {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+.forgot {
+  color: var(--secondary-color);
+  cursor: pointer;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 10px;
+  background: var(--heading-color);
+  color: var(--white-color);
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+.login-btn:hover {
+  background: var(--heading-color);
+}
+
+.divider {
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.socials {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.socials button {
+  border: none;
+  padding: 8px 10px;
+  color: var(--white-color);
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.fb {
+  background: var(--primary-black-color);
+}
+
+.tw {
+  background: var(--sub-bg-color);
+}
+
+.gp {
+  background: var(--secondary-color);
+}
+
+.gh {
+  background: var(--primary-color);
+}
+
+.signup {
+  margin-top: 15px;
+  color: var(--white-color);
+  font-size: 14px;
+}
+
+.signup span {
+  text-decoration: underline;
+  cursor: pointer;
+}
